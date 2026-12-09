@@ -9,9 +9,18 @@ Aspiring Salesforce Developer | Apex | LWC | Triggers | Flows | Integration | Sa
 
 ---
 ## 💼 Experience
+### Salesforce Developer Intern
+**Adnolgy Infotech Pvt. Ltd**
+📍 Pune, India 
+📅 19 Aug 2026 – 19 Oct 2026
+
+- Developed Salesforce solutions using Apex, Triggers, SOQL, SOSL, and Flow to automate business processes and implement business logic.
+- Built interactive Lightning Web Components with CRUD operations, data tables, and parent-child communication.
+- Contributed to a FoodHub Restaurant Management System using Salesforce Admin, Apex, LWC, and REST API integration, with order management, dashboards, and discount approvals.
+
 ### Cloud Computing Intern
 **Intelligence CloudGen Technologies**  
-📍 Pune, India  
+📍 Pune, India 
 📅 15 Jan 2026 – 15 Mar 2026
 
 - Learned cloud computing fundamentals and AWS services.
@@ -38,23 +47,23 @@ Aspiring Salesforce Developer | Apex | LWC | Triggers | Flows | Integration | Sa
 ![REST API](https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Agentforce](https://img.shields.io/badge/Agentforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ## 🚀 Projects
+- 📌 **[FoodHub Restaurant Management System]**  
+  - Developed a Salesforce application to manage customers, menu items, orders, and table statuses using LWC, Apex, and SOQL.
+  -  Implemented order processing, discount approval workflows, and order-status validation using Apex classes and Triggers.
+  -  Automated processes with Flow Builder and created a dashboard to track orders and table availability.
+
 - 📌 **[Employee Leave Management System]**  
  Implemented Apex Triggers, Reports , Dashboards, and Lightning Web Components (LWC) to manage leave records,
 generate real-time insights, and improve HR workflow efficiency.
-- 📌 **[Hospital Management System]**  
-  Developed a Recruitment , Job Application Portal in Salesforce to manage job openings, candidate applications,
-interview scheduling, and hiring workflows using Custom Objects, Apex, Flows, and Lightning Web Components (LWC).  
 
-- 📌 **[AI Recruitment Assistant]**  
- Developed an AI-powered Recruitment Assistant using Agentforce, Salesforce Flows, and Apex to automate candidate
-screening, interview scheduling, and recruitment workflows
- 
 ---
 
 ## 📜 Certifications
+- Deloitte Technology Job Simulation – Forage • Tata GenAI Data Analytics – Forage
 - 📖 AWS Foundations: Getting Started with AWS Cloud Essentials (AWS) 
 - 📊 IBM Data Fundamentals Professional Certificate
 - 📌 Gemini for Google Workspace Google Cloud (Simplilearn SkillUp) 
+- Tata GenAI Data Analytics — Completed AI-powered data analytics simulation.
 
 ---
 
